@@ -1,0 +1,20 @@
+{
+  "pnr": [
+    {
+      "pnr": "1234567890",
+      "train": "Rajdhani Express",
+      "status": "Confirmed",
+      "passenger": "Ravi Kumar",
+      "coach": "B2",
+      "seat": "21"
+    },
+    {
+      "pnr": "9876543210",
+      "train": "Shatabdi Express",
+      "status": "Waiting List",
+      "passenger": "Anjali Sharma",
+      "coach": "S1",
+      "seat": "15"
+    }
+  ]
+}
